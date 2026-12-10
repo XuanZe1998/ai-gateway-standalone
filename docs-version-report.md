@@ -5,17 +5,17 @@
 - 总文档数: 184
 - 近7天变更: 7
 - 版本文件: /home/runner/work/ai-gateway-standalone/ai-gateway-standalone/docs/docs-versions.json
-- 最后扫描: 2026-12-09 14:36:10
+- 最后扫描: 2026-12-10 16:41:27
 
 ## 最近变更
 
+- **MODIFIED**: docs-version-report.md (1.0.85 → 1.0.86) - 2026-12-10
 - **MODIFIED**: docs-version-report.md (1.0.84 → 1.0.85) - 2026-12-09
 - **MODIFIED**: docs-version-report.md (1.0.83 → 1.0.84) - 2026-12-08
 - **MODIFIED**: docs-version-report.md (1.0.82 → 1.0.83) - 2026-12-07
 - **MODIFIED**: docs-version-report.md (1.0.81 → 1.0.82) - 2026-12-06
 - **MODIFIED**: docs-version-report.md (1.0.80 → 1.0.81) - 2026-12-05
 - **MODIFIED**: docs-version-report.md (1.0.79 → 1.0.80) - 2026-12-04
-- **MODIFIED**: docs-version-report.md (1.0.78 → 1.0.79) - 2026-12-03
 
 ## 过期文档 (30天未更新)
 
@@ -742,7 +742,7 @@
 
 ## 所有文档版本
 
-- **docs-version-report.md**: v1.0.85 - 2026-12-09 (a4b6b0a3)
+- **docs-version-report.md**: v1.0.86 - 2026-12-10 (4ff2a6b7)
 - **docs/zh/index.md**: v1.0.5 - 2026-10-20 (c356ab75)
 - **docs/en/index.md**: v1.0.5 - 2026-10-20 (c356ab75)
 - **README.md**: v1.0.17 - 2026-10-20 (c356ab75)
