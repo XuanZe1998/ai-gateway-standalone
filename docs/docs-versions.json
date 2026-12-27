@@ -2112,10 +2112,10 @@
     },
     "docs-version-report.md": {
       "FilePath": "docs-version-report.md",
-      "Version": "1.0.102",
-      "LastModified": "2026-12-26T08:28:21.721267",
-      "ContentHash": "6011c43d06dc524b",
-      "GitCommit": "af6d970a",
+      "Version": "1.0.103",
+      "LastModified": "2026-12-27T08:34:33.068742",
+      "ContentHash": "04650d236b88d828",
+      "GitCommit": "0ec6c5e7",
       "Author": "GitHub Action",
       "ChangeSummary": "",
       "Dependencies": []
@@ -2376,238 +2376,6 @@
     }
   },
   "changes": [
-    {
-      "FilePath": "CLAUDE.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.888930",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "QWEN.md",
-      "OldVersion": "1.0.1",
-      "NewVersion": "1.0.2",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:47.891067",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "README-STANDALONE.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.893039",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "README-ZH.md",
-      "OldVersion": "1.0.4",
-      "NewVersion": "1.0.5",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:47.895116",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "README.md",
-      "OldVersion": "1.0.12",
-      "NewVersion": "1.0.13",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:47.897075",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "docs-version-report.md",
-      "OldVersion": "1.0.11",
-      "NewVersion": "1.0.12",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:47.899347",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "docs/CHANGELOG-v2.5.x.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.901394",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/README-UPSTREAM.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.903584",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/README.md",
-      "OldVersion": "1.0.1",
-      "NewVersion": "1.0.2",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:47.905551",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "docs/campus-deployment-20260928.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.907456",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/campus-key-cutover.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.909359",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/code-review-2026-06-04.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.911390",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/configuration-guide.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:47.913486",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/en/troubleshooting/common-issues.md",
-      "OldVersion": "1.0.3",
-      "NewVersion": "1.0.4",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-28T08:16:48.073599",
-      "Description": "文档modified"
-    },
-    {
-      "FilePath": "docs/model-square-deployment-20260928.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.082729",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/plan-non-chat-endpoints-analysis.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.085224",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/plans/2026-06-24-billing-discount-enterprise-personal-plan.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.087773",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/plans/2026-06-24-free-tokens-plan.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.090403",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/plans/2026-07-01-stream-options-injection-plan.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.092733",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/specs/2026-06-24-billing-discount-enterprise-personal-design.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.094899",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/specs/2026-06-24-free-tokens-design.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.097117",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/specs/2026-07-01-stream-options-injection-design.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.099208",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/superpowers/specs/2026-07-07-ai-account-balance-migration-design.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.101411",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/teacher-device-bound-access.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.103404",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/weekly-report-2026-09-14-to-09-18.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.106010",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/zh/deployment/campus-distributed-deployment.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.146208",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/zh/deployment/production-readiness.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.165336",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/zh/deployment/vm-capacity-sizing-30000-users.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.169794",
-      "Description": "文档created"
-    },
-    {
-      "FilePath": "docs/zh/troubleshooting/campus-cas-login-not-found.md",
-      "OldVersion": "",
-      "NewVersion": "1.0.0",
-      "ChangeType": "CREATED",
-      "Timestamp": "2026-09-28T08:16:48.284065",
-      "Description": "文档created"
-    },
     {
       "FilePath": "CLAUDE.md",
       "OldVersion": "1.0.0",
@@ -4919,7 +4687,15 @@
       "ChangeType": "MODIFIED",
       "Timestamp": "2026-12-26T08:28:21.721277",
       "Description": "文档modified"
+    },
+    {
+      "FilePath": "docs-version-report.md",
+      "OldVersion": "1.0.102",
+      "NewVersion": "1.0.103",
+      "ChangeType": "MODIFIED",
+      "Timestamp": "2026-12-27T08:34:33.068749",
+      "Description": "文档modified"
     }
   ],
-  "last_updated": "2026-12-26T08:28:22.296062"
+  "last_updated": "2026-12-27T08:34:33.747498"
 }
